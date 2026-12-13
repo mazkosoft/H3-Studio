@@ -1,0 +1,3 @@
+TAEH3 temporal preview model: madebyollin/taehv, revision 62f7591f59dfbb4c3c02b7a61d180a9eeaba26c; MIT. https://github.com/madebyollin/taehv
+Verified SHA256: 4fd022bfcab08772fe0536b17ea1a3bbb5625be11e397868d1c5d891863d4c13
+Audio protocol derivative: MiniMax H3 Audio T8 contributors; GPL-3.0-or-later. Other third-party packages and H3 model weights are not redistributed here. New MAZKO components and workflow: shared for testing by MAZKO; further redistribution license to be selected by author. No warranty.

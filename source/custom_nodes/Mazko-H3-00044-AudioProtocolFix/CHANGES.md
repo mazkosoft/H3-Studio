@@ -1,0 +1,1 @@
+Derived from MiniMax H3 Audio T8 contributors, GPL-3.0-or-later. Modified 2026-12-12: detect the slope-scaled local MiniMax core and avoid applying its audio velocity scaling twice. Corresponding source is sampling.py and __init__.py. Full GPL text: ../../licenses/GPL-3.0.txt. No warranty.

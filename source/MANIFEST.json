@@ -1,0 +1,137 @@
+[
+  {
+    "file": "custom_nodes/Mazko-H3-00044-AudioProtocolFix/__init__.py",
+    "bytes": 1204,
+    "sha256": "2c9089e4c3211ebe9da0999943c7ca308337a3586b2d91b1c9a84859b00157eb"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-00044-AudioProtocolFix/CHANGES.md",
+    "bytes": 292,
+    "sha256": "1a33e56e7661744238075887add7cbcfa1ea905d5221b5087df1503ede6dd65d"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-00044-AudioProtocolFix/LICENSE",
+    "bytes": 659,
+    "sha256": "a47f0c61a1d085700264005ce6efb3bd7d82a44df4d9b58d95824b2c4bc307c1"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-00044-AudioProtocolFix/sampling.py",
+    "bytes": 10687,
+    "sha256": "2ba15db84b9297210b8bbc6c3246f133ba72f474edd43a10986ee4e31ec8570b"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-ProductionMaster/__init__.py",
+    "bytes": 7643,
+    "sha256": "999c1211319f87a318a14fee98b23ce5734fcb84939c6d45578e5cc9d23a4e57"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-ProjectCheckpoint/__init__.py",
+    "bytes": 8091,
+    "sha256": "baf616f511eb72a56ec4cea6e035feb04dac0948c328c8bda4d23a3659aa8ef0"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-ProjectCheckpoint/web/panel.js",
+    "bytes": 57646,
+    "sha256": "db0cc904041a3d80274b0fe454c2800a1b9d8066832147818dd3b9b29d8e8b43"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-Studio-Navigator/__init__.py",
+    "bytes": 51,
+    "sha256": "5029cdfa94ed0c584a4d103665d5922adaa7925cff3d174cc782f20c5da842c6"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-Studio-Navigator/web/navigator.js",
+    "bytes": 4591,
+    "sha256": "3c272ae0085c0c77ce11f5bb265f67195fe982bf3ad53a0a2399761a5d52a487"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-Studio-R4/__init__.py",
+    "bytes": 7419,
+    "sha256": "a5e7673594193be84397760b372686afafc4bbbad4b066e8c8e066d4bacf61ae"
+  },
+  {
+    "file": "custom_nodes/Mazko-H3-Studio-R7/__init__.py",
+    "bytes": 4924,
+    "sha256": "ad36e402be58b690fc368aa3e4e610259e0f6b0add95f839a0bb728bd861aa9c"
+  },
+  {
+    "file": "DOWNLOADS.md",
+    "bytes": 2003,
+    "sha256": "e1fca10f2333d0341cd916f2b397f2ce7ec1b5482a39cd5608c9ea99be72f552"
+  },
+  {
+    "file": "examples/01_Text_to_video.json",
+    "bytes": 177761,
+    "sha256": "e2528d8329d39244cf52aa211367cd89533061dc3f67c41da0fe252e743ecf0c"
+  },
+  {
+    "file": "examples/02_First_Last_Frame.json",
+    "bytes": 177765,
+    "sha256": "06af6f64273791a5b8c4f3ad01088435642f8b3631511176b1305636787cecb2"
+  },
+  {
+    "file": "examples/03_Multi_Reference.json",
+    "bytes": 177814,
+    "sha256": "67c6e0b98f3fc6249e78d58a4d5cde41303d4a07f901f00919d3db6b22fb6ea5"
+  },
+  {
+    "file": "input/MAZKO_H3_examples/motion_reference.mp4",
+    "bytes": 273294,
+    "sha256": "902ba447a9604062663e60cbcd6e31764cad967b70763a90c6561cce6e1d0e82"
+  },
+  {
+    "file": "input/MAZKO_H3_examples/object_end.png",
+    "bytes": 4666,
+    "sha256": "c12d559c18ef92fcdee89c64068e2f642bbd9394892df9e64b65eb8f4d57761f"
+  },
+  {
+    "file": "input/MAZKO_H3_examples/object_start.png",
+    "bytes": 4666,
+    "sha256": "c12d559c18ef92fcdee89c64068e2f642bbd9394892df9e64b65eb8f4d57761f"
+  },
+  {
+    "file": "input/MAZKO_H3_examples/object_variant.png",
+    "bytes": 4651,
+    "sha256": "39a8cab83ba51326f28a8ad6e302e774e30e1fdcdab85e786e22ef429f365ec1"
+  },
+  {
+    "file": "input/MAZKO_H3_examples/pulse_reference.wav",
+    "bytes": 384044,
+    "sha256": "e843f2e8522eb2a94ea922f121408a38d53567f6ce3db812cd0c89a1d19c4592"
+  },
+  {
+    "file": "licenses/GPL-3.0.txt",
+    "bytes": 35823,
+    "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+  },
+  {
+    "file": "licenses/NOTICE.txt",
+    "bytes": 515,
+    "sha256": "8d912b2ed0ee7caf625278a8dd2d896329ec72a54ceac70d9a62b51e0433831c"
+  },
+  {
+    "file": "licenses/TAEH3-MIT.txt",
+    "bytes": 1094,
+    "sha256": "94cf13c15a2912375a8d063965d5656be1977b73bd3a14bd9cbbd5f560da0be8"
+  },
+  {
+    "file": "models/vae_approx/taeh3.safetensors",
+    "bytes": 22709752,
+    "sha256": "4fd022bfcab08772fe0536b17ea1a3bbb5625be11e397868d1c5d891863d4c13"
+  },
+  {
+    "file": "README_CN.md",
+    "bytes": 1278,
+    "sha256": "882559de98c783fd32d37401614e9c87a73d49fbdb0114daa47bca75b0e742b0"
+  },
+  {
+    "file": "workflows/01_H3_Studio_R8_Public.json",
+    "bytes": 177857,
+    "sha256": "46084568af2b47bca9168025693c54b2faf36dfeab348ef83e300387870cf5b5"
+  },
+  {
+    "file": "workflows/02_H3_Resume_Project.json",
+    "bytes": 69776,
+    "sha256": "9464e89cd1f853f5869158e404dbad4d508558c7cb580bd445d8686f92e0b629"
+  }
+]
