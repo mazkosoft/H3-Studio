@@ -750,7 +750,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/pulse_reference.wav",
+        "MAZKO_H3_example_pulse_reference.wav",
         null,
         null
       ],
@@ -823,7 +823,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/pulse_reference.wav",
+        "MAZKO_H3_example_pulse_reference.wav",
         null,
         null
       ],
@@ -1054,7 +1054,7 @@
         }
       },
       "widgets_values": {
-        "video": "MAZKO_H3_examples/motion_reference.mp4",
+        "video": "MAZKO_H3_example_motion_reference.mp4",
         "force_rate": 24,
         "custom_width": 0,
         "custom_height": 0,
@@ -1132,7 +1132,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/pulse_reference.wav",
+        "MAZKO_H3_example_pulse_reference.wav",
         null,
         null
       ],
@@ -1886,7 +1886,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -1959,7 +1959,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -2032,7 +2032,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -3073,7 +3073,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -3146,7 +3146,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_variant.png",
+        "MAZKO_H3_example_object_variant.png",
         "image"
       ],
       "color": "#39444b",
@@ -3219,7 +3219,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -3292,7 +3292,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -3365,7 +3365,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -4177,7 +4177,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_end.png",
+        "MAZKO_H3_example_object_end.png",
         "image"
       ],
       "color": "#39444b",
@@ -4742,7 +4742,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",
@@ -4916,7 +4916,7 @@
         }
       },
       "widgets_values": {
-        "video": "MAZKO_H3_examples/motion_reference.mp4",
+        "video": "MAZKO_H3_example_motion_reference.mp4",
         "force_rate": 24,
         "custom_width": 0,
         "custom_height": 0,
@@ -5096,7 +5096,7 @@
         }
       },
       "widgets_values": {
-        "video": "MAZKO_H3_examples/motion_reference.mp4",
+        "video": "MAZKO_H3_example_motion_reference.mp4",
         "force_rate": 24,
         "custom_width": 0,
         "custom_height": 0,
@@ -5175,7 +5175,7 @@
         }
       },
       "widgets_values": [
-        "MAZKO_H3_examples/object_start.png",
+        "MAZKO_H3_example_object_start.png",
         "image"
       ],
       "color": "#39444b",

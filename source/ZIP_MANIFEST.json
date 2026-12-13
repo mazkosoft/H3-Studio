@@ -1,5 +1,50 @@
 [
   {
+    "file": "assets/01-create.png",
+    "bytes": 106399,
+    "sha256": "4d9653685b12e68adb4664a9d19e8bf948ef2653aab606a6c1bbaf2cdb408d7f"
+  },
+  {
+    "file": "assets/02-reference.png",
+    "bytes": 79594,
+    "sha256": "70bcdc4f12503a3033bfdcaf5a4bd1bb9427b8bc429796bee3c79def5575d494"
+  },
+  {
+    "file": "assets/03-preview-settings.png",
+    "bytes": 109106,
+    "sha256": "07403c04b6c0c250d7e444103177d52659af271b90b5be88556c71a7fbf89ff8"
+  },
+  {
+    "file": "assets/04-check.png",
+    "bytes": 106682,
+    "sha256": "b5f296b41041da20b58c72040e8a8929ed7f3e620db588b4ad13ce6b58e1524f"
+  },
+  {
+    "file": "assets/demo-base.jpg",
+    "bytes": 7670,
+    "sha256": "ce7d73fa836daf4c109dbd3f249a61adce321fe4c45810a4102defad87187c73"
+  },
+  {
+    "file": "assets/demo-base.mp4",
+    "bytes": 122725,
+    "sha256": "71e9ed4550a4c1b0a6d8cd2cc572ed45d6b4634c4648e856ff4b050823f1b3a4"
+  },
+  {
+    "file": "assets/demo-final.jpg",
+    "bytes": 21443,
+    "sha256": "94459d9642bdd2a28c054ecef01067d4554844effc618d9b037bd7aee34778f8"
+  },
+  {
+    "file": "assets/demo-final.mp4",
+    "bytes": 240702,
+    "sha256": "c3c0f7e17d33e6c6da64ab7d5ccc203e05d09681c3f74c8a4ffd03d8435d5833"
+  },
+  {
+    "file": "assets/h3-mark.svg",
+    "bytes": 757,
+    "sha256": "9531e2a1e7e703babc97e0ce75da1b437d9e77933b9f06fb2fc9a2a195416913"
+  },
+  {
     "file": "custom_nodes/Mazko-H3-00044-AudioProtocolFix/__init__.py",
     "bytes": 1204,
     "sha256": "2c9089e4c3211ebe9da0999943c7ca308337a3586b2d91b1c9a84859b00157eb"
@@ -55,29 +100,24 @@
     "sha256": "ad36e402be58b690fc368aa3e4e610259e0f6b0add95f839a0bb728bd861aa9c"
   },
   {
-    "file": "DOWNLOADS.md",
-    "bytes": 2003,
-    "sha256": "e1fca10f2333d0341cd916f2b397f2ce7ec1b5482a39cd5608c9ea99be72f552"
-  },
-  {
     "file": "English/examples/01_Text_to_video.json",
-    "bytes": 177721,
-    "sha256": "311f9f65d2495c701c080d4a0cf969d965d5121ea5a049e1c769f41fe585c4e6"
+    "bytes": 177704,
+    "sha256": "dc267eb7f50852dd77bc8178389f7d55650a6e6ab580c2ece44f748d97686a2e"
   },
   {
     "file": "English/examples/02_First_Last_Frame.json",
-    "bytes": 177725,
-    "sha256": "68083f5910c592cc4b5261851c5b2ea15dcead8900b8d98ede60abb7fa3ffe65"
+    "bytes": 177708,
+    "sha256": "9a55aa10ceb8a4617ad5b859a5ab08df1d7f798da960259aebd714d2992ab8d3"
   },
   {
     "file": "English/examples/03_Multi_Reference.json",
-    "bytes": 177774,
-    "sha256": "fd23bd14b0f098fe2e4d80d3356c19a9e9160c0dac0320ce8a72df58b5cd8c19"
+    "bytes": 177757,
+    "sha256": "638cb998b2e270f3d1fce07e062027e1adf53a50cde81dc0cef0bcdf9f200ddd"
   },
   {
     "file": "English/workflows/01_H3_Studio_R8_Public.json",
-    "bytes": 177817,
-    "sha256": "cfa4528497dc1b4405795cdf1afbaf717162e78845f9a869f937f2d86847c2e0"
+    "bytes": 177800,
+    "sha256": "b3fac1a35e0a1b1d73ec5b930e317309aa2ac48882a1565a4429a2f82f986f57"
   },
   {
     "file": "English/workflows/02_H3_Resume_Project.json",
@@ -86,41 +126,41 @@
   },
   {
     "file": "examples/01_Text_to_video.json",
-    "bytes": 177761,
-    "sha256": "e2528d8329d39244cf52aa211367cd89533061dc3f67c41da0fe252e743ecf0c"
+    "bytes": 177744,
+    "sha256": "abe161d4b04b496756f4b2182de3b91f9fea9aa5344636671fd559229f404930"
   },
   {
     "file": "examples/02_First_Last_Frame.json",
-    "bytes": 177765,
-    "sha256": "06af6f64273791a5b8c4f3ad01088435642f8b3631511176b1305636787cecb2"
+    "bytes": 177748,
+    "sha256": "eca509221d994e9095cc3ab85150c82f1f9a3727cec36c9e9a70aab0fa63f1a9"
   },
   {
     "file": "examples/03_Multi_Reference.json",
-    "bytes": 177814,
-    "sha256": "67c6e0b98f3fc6249e78d58a4d5cde41303d4a07f901f00919d3db6b22fb6ea5"
+    "bytes": 177797,
+    "sha256": "8c6d790957707d15ebb2307bb0910eba617213c2da84d20f13b3703637d512e8"
   },
   {
-    "file": "input/MAZKO_H3_examples/motion_reference.mp4",
+    "file": "input/MAZKO_H3_example_motion_reference.mp4",
     "bytes": 273294,
     "sha256": "902ba447a9604062663e60cbcd6e31764cad967b70763a90c6561cce6e1d0e82"
   },
   {
-    "file": "input/MAZKO_H3_examples/object_end.png",
+    "file": "input/MAZKO_H3_example_object_end.png",
     "bytes": 4666,
     "sha256": "c12d559c18ef92fcdee89c64068e2f642bbd9394892df9e64b65eb8f4d57761f"
   },
   {
-    "file": "input/MAZKO_H3_examples/object_start.png",
+    "file": "input/MAZKO_H3_example_object_start.png",
     "bytes": 4666,
     "sha256": "c12d559c18ef92fcdee89c64068e2f642bbd9394892df9e64b65eb8f4d57761f"
   },
   {
-    "file": "input/MAZKO_H3_examples/object_variant.png",
+    "file": "input/MAZKO_H3_example_object_variant.png",
     "bytes": 4651,
     "sha256": "39a8cab83ba51326f28a8ad6e302e774e30e1fdcdab85e786e22ef429f365ec1"
   },
   {
-    "file": "input/MAZKO_H3_examples/pulse_reference.wav",
+    "file": "input/MAZKO_H3_example_pulse_reference.wav",
     "bytes": 384044,
     "sha256": "e843f2e8522eb2a94ea922f121408a38d53567f6ce3db812cd0c89a1d19c4592"
   },
@@ -146,18 +186,13 @@
   },
   {
     "file": "README.md",
-    "bytes": 3132,
-    "sha256": "9d46bf67cd0c4800b08aeebfed6dbe8d8cb920702b5fcfd484fa2063609c1125"
-  },
-  {
-    "file": "README_CN.md",
-    "bytes": 1997,
-    "sha256": "bcb078f13abd7ff282afddce6b0094095fa2bd667c7cc4438759c52133bab75d"
+    "bytes": 15229,
+    "sha256": "d523a057c84423adb4edb1b7de757986701916ada019b19f062a1a1eb8af5893"
   },
   {
     "file": "workflows/01_H3_Studio_R8_Public.json",
-    "bytes": 177857,
-    "sha256": "46084568af2b47bca9168025693c54b2faf36dfeab348ef83e300387870cf5b5"
+    "bytes": 177840,
+    "sha256": "589f89f9ba5e4133ae410512c0bfdae396dd1f6b5e644548916f3ad4c663a660"
   },
   {
     "file": "workflows/02_H3_Resume_Project.json",
