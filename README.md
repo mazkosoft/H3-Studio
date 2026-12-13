@@ -70,23 +70,31 @@ RTX 5060 Laptop 8GB、Core Ultra 7 255HX、32GB RAM、Windows 11、ComfyUI 0.31.
 FFmpeg/FFprobe：[下载](https://ffmpeg.org/download.html)。放大模型需重命名为上列目标文件名。模型遵循上游许可；SageAttention不兼容时使用兼容模式。
 
 ### 实际操作教程
-下载 ZIP，解压并合并 custom_nodes、input、models 到 ComfyUI 对应目录。按上面清单安装模型及节点，FFmpeg/FFprobe 加入 PATH，重启。导入 workflows/01_H3_Studio_R8_Public.json，英文画布在 English/workflows。右上角切换语言。初次建议 0.1 MP、短时长、4步快速预览；通过后再开启细化。
+下载 ZIP，解压并合并 custom_nodes、input、models 到 ComfyUI 对应目录。按上面清单安装模型及节点，FFmpeg/FFprobe 加入 PATH，重启。导入 workflows/01_H3_Studio_R8_Public.json，英文画布在 English/workflows。右上角切换语言。初次建议 0.1 MP、短时长、4步快速预览；通过后再开启细化。以下中文截图为此前真实界面，参数与独立公开示例视频不完全相同。
 
 **01 / 打开工作流** — 导入主工作流。左侧设置画幅和时长，中间填写提示词，右侧设置采样及放大。
 
-![01 / Open workflow](assets/01-create.png)
+![中文创作面板](assets/01-create-zh.png)
 
-**02 / 选择参考素材** — 打开图片页，启用素材，点击引用标签插入提示词。公开示例仅启用第一张图片。
+中文 R8 实拍；提示词为作者示例。
 
-![02 / Choose references](assets/02-reference.png)
+**02 / 选择参考素材** — 打开图片页，启用素材，点击引用标签插入提示词。公开示例仅启用第一张图片。此处为此前中文素材页实拍，私人素材已遮挡。
 
-**03 / 设置生成规格** — 本案例使用 0.1 MP、目标 2 秒、基础4步、细化2步、2×放大。左侧显示实际成片尺寸。
+![中文素材页](assets/02-reference-zh.png)
 
-![03 / Set generation parameters](assets/03-preview-settings.png)
+中文素材页实拍（较早版本）；私人素材与文件名已遮挡。
+
+**03 / 设置生成规格** — 图中为 0.2 MP、目标5秒、基础4步、细化4步、2倍放大的实拍设置。初次试跑可改为下方公开案例的 0.1 MP、2秒、4+2步。
+
+![中文生成规格](assets/03-preview-settings-zh.png)
+
+中文 R8 实拍：0.2 MP / 5 秒 / 4+4 步。
 
 **04 / 检查并生成** — 先点击检查，修正缺失素材或模型，再点击检查并生成。输出页查看基础与高清成片；可保存一采 AV 工程后续采。
 
-![04 / Check and generate](assets/04-check.png)
+![中文检查并生成入口](assets/04-check-zh.png)
+
+中文 R8 实拍：底部检查并生成入口，非预检成功结果。
 
 ### 公开示例
 纯文生、首尾帧、多参考三套案例均随包提供。实际生成结果：
@@ -203,4 +211,5 @@ Enable Save base AV project before generating; open the corresponding 02_H3_Resu
 MAZKO / mazkosoft: workflow integration, UI, examples, tests and documentation. MiniMax AI · ComfyUI / Comfy Org · LightX2V · PlagueKind · LBH-123-AI · kijai · Kosinkadink · crystian · rgthree · nova452 · VRGameDevGirl · T8 audio contributors · Ollin Boer Bohan / TAEH3. [Third-party licenses](source/licenses/NOTICE.txt).
 
 
-ZIP SHA256: 5c6b981762060ee972dc88fa0f44b2b4832ab6d901e7ee273e3badf47001742d
+
+ZIP SHA256: d921e82d76741b1f9314f9b0f7f3bb58025555ab891146da485166203e7cf37c

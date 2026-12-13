@@ -1,8 +1,18 @@
 [
   {
+    "file": "assets/01-create-zh.png",
+    "bytes": 135518,
+    "sha256": "1d581750ebb5d3aa14fef3721eb9f789af739a9b6751d0e8f505c23ffaf7fbd8"
+  },
+  {
     "file": "assets/01-create.png",
     "bytes": 106399,
     "sha256": "4d9653685b12e68adb4664a9d19e8bf948ef2653aab606a6c1bbaf2cdb408d7f"
+  },
+  {
+    "file": "assets/02-reference-zh.png",
+    "bytes": 60497,
+    "sha256": "84aad3abe77f1c796a7a0fb0e48df96f96446036fae05e74c77eeddeeccd356b"
   },
   {
     "file": "assets/02-reference.png",
@@ -10,9 +20,19 @@
     "sha256": "70bcdc4f12503a3033bfdcaf5a4bd1bb9427b8bc429796bee3c79def5575d494"
   },
   {
+    "file": "assets/03-preview-settings-zh.png",
+    "bytes": 141280,
+    "sha256": "8dd6bc6d4ba43136a98b29056fecd8e1a4a0ad493efbe4b22ae96d6548fd0f4a"
+  },
+  {
     "file": "assets/03-preview-settings.png",
     "bytes": 109106,
     "sha256": "07403c04b6c0c250d7e444103177d52659af271b90b5be88556c71a7fbf89ff8"
+  },
+  {
+    "file": "assets/04-check-zh.png",
+    "bytes": 135518,
+    "sha256": "1d581750ebb5d3aa14fef3721eb9f789af739a9b6751d0e8f505c23ffaf7fbd8"
   },
   {
     "file": "assets/04-check.png",
@@ -186,8 +206,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 15229,
-    "sha256": "d523a057c84423adb4edb1b7de757986701916ada019b19f062a1a1eb8af5893"
+    "bytes": 15686,
+    "sha256": "9396d00baae8cb14b4042a3ba11f835f018c14b105a89825dd8db1ce2f8e319a"
   },
   {
     "file": "workflows/01_H3_Studio_R8_Public.json",
