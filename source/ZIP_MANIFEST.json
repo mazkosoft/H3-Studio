@@ -31,8 +31,8 @@
   },
   {
     "file": "custom_nodes/Mazko-H3-ProjectCheckpoint/web/panel.js",
-    "bytes": 57646,
-    "sha256": "db0cc904041a3d80274b0fe454c2800a1b9d8066832147818dd3b9b29d8e8b43"
+    "bytes": 90104,
+    "sha256": "0b7394bb218dc4aa824e6511f8bc776c98caba70d420ebc6f557b6cbd47f3dd8"
   },
   {
     "file": "custom_nodes/Mazko-H3-Studio-Navigator/__init__.py",
@@ -41,8 +41,8 @@
   },
   {
     "file": "custom_nodes/Mazko-H3-Studio-Navigator/web/navigator.js",
-    "bytes": 4591,
-    "sha256": "3c272ae0085c0c77ce11f5bb265f67195fe982bf3ad53a0a2399761a5d52a487"
+    "bytes": 5386,
+    "sha256": "4731f400d8117fcf48f9b3b91b9622db750b10e491e90cfc61f00192188ad498"
   },
   {
     "file": "custom_nodes/Mazko-H3-Studio-R4/__init__.py",
@@ -58,6 +58,31 @@
     "file": "DOWNLOADS.md",
     "bytes": 2003,
     "sha256": "e1fca10f2333d0341cd916f2b397f2ce7ec1b5482a39cd5608c9ea99be72f552"
+  },
+  {
+    "file": "English/examples/01_Text_to_video.json",
+    "bytes": 177721,
+    "sha256": "311f9f65d2495c701c080d4a0cf969d965d5121ea5a049e1c769f41fe585c4e6"
+  },
+  {
+    "file": "English/examples/02_First_Last_Frame.json",
+    "bytes": 177725,
+    "sha256": "68083f5910c592cc4b5261851c5b2ea15dcead8900b8d98ede60abb7fa3ffe65"
+  },
+  {
+    "file": "English/examples/03_Multi_Reference.json",
+    "bytes": 177774,
+    "sha256": "fd23bd14b0f098fe2e4d80d3356c19a9e9160c0dac0320ce8a72df58b5cd8c19"
+  },
+  {
+    "file": "English/workflows/01_H3_Studio_R8_Public.json",
+    "bytes": 177817,
+    "sha256": "cfa4528497dc1b4405795cdf1afbaf717162e78845f9a869f937f2d86847c2e0"
+  },
+  {
+    "file": "English/workflows/02_H3_Resume_Project.json",
+    "bytes": 69785,
+    "sha256": "e6e2590435bb35a3df574f54f9b2f42877f1b6ef6255b6f4588f669c15e632d8"
   },
   {
     "file": "examples/01_Text_to_video.json",
@@ -120,9 +145,14 @@
     "sha256": "4fd022bfcab08772fe0536b17ea1a3bbb5625be11e397868d1c5d891863d4c13"
   },
   {
+    "file": "README.md",
+    "bytes": 3132,
+    "sha256": "9d46bf67cd0c4800b08aeebfed6dbe8d8cb920702b5fcfd484fa2063609c1125"
+  },
+  {
     "file": "README_CN.md",
-    "bytes": 1278,
-    "sha256": "882559de98c783fd32d37401614e9c87a73d49fbdb0114daa47bca75b0e742b0"
+    "bytes": 1997,
+    "sha256": "bcb078f13abd7ff282afddce6b0094095fa2bd667c7cc4438759c52133bab75d"
   },
   {
     "file": "workflows/01_H3_Studio_R8_Public.json",
